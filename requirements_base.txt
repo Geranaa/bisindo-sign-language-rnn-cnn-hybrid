@@ -1,0 +1,11 @@
+# FONDASI UTAMA - JANGAN DIINSTAL LANGSUNG
+
+# Scientific & ML Stack
+numpy==1.26.4
+mediapipe==0.10.13
+
+# UI
+PyQt5
+
+# Computer Vision
+opencv-python

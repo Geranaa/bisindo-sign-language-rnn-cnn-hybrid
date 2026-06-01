@@ -1,0 +1,22 @@
+# ==========================================
+# GITIGNORE - TUGAS AKHIR BAHASA ISYARAT
+# ==========================================
+
+# 1. Python (File terjemahan otomatis & cache)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 2. Virtual Environment (Jika Anda membuat venv lokal di folder ini)
+venv/
+.venv/
+env/
+.env/
+
+# 3. Sistem Operasi (File sampah bawaan Windows/Mac)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

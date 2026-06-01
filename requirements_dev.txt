@@ -1,0 +1,12 @@
+# Python3 yang digunakan adalah versi 3.11
+
+# ==============================================================================
+# REQUIREMENTS - DEVELOPER (DEVELOPMENT & RESEARCH ENVIRONMENT)
+# ==============================================================================
+-r requirements.txt
+
+# Pustaka analisis data & visualisasi grafis
+scipy==1.12.0
+scikit-learn==1.4.2
+matplotlib==3.8.4
+tqdm

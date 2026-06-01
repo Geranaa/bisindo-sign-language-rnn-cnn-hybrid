@@ -1,0 +1,7 @@
+# Python3 yang digunakan adalah versi 3.11
+
+# installasi dependensi dari requirements_base.txt
+-r requirements_base.txt
+
+# TensorFlow & Keras
+tensorflow==2.16.1
